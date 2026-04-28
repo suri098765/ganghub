@@ -1,0 +1,178 @@
+[
+  {
+    "id": 1,
+    "name": "Suresh",
+    "role": "Admin",
+    "photo": "suresh.jpg",
+    "contacts": {
+      "whatsapp": "https://wa.me/918073817281",
+      "insta": "https://instagram.com/yourhandle",
+      "phone": "tel:+918073817281"
+    }
+  },
+  {
+    "id": 2,
+    "name": "Daddy",
+    "role": "Member",
+    "photo": "friend.jpg",
+    "contacts": {
+      "whatsapp": "https://wa.me/91XXXXXXXXXX",
+      "insta": "https://instagram.com/handle",
+      "phone": "tel:+91XXXXXXXXXX"
+    }
+  },
+  {
+    "id": 1,
+    "name": "Raghu",
+    "role": "Member",
+    "photo": "suresh.jpg",
+    "contacts": {
+      "whatsapp": "https://wa.me/91XXXXXXXXXX",
+      "insta": "https://instagram.com/yourhandle",
+      "phone": "tel:+91XXXXXXXXXX"
+    }
+  },
+  {
+    "id": 2,
+    "name": "Daddy",
+    "role": "Member",
+    "photo": "friend.jpg",
+    "contacts": {
+      "whatsapp": "https://wa.me/91XXXXXXXXXX",
+      "insta": "https://instagram.com/handle",
+      "phone": "tel:+91XXXXXXXXXX"
+    }
+  },
+  {
+    "id": 2,
+    "name": "Daddy",
+    "role": "Member",
+    "photo": "friend.jpg",
+    "contacts": {
+      "whatsapp": "https://wa.me/91XXXXXXXXXX",
+      "insta": "https://instagram.com/handle",
+      "phone": "tel:+91XXXXXXXXXX"
+    }
+  },
+  {
+    "id": 2,
+    "name": "Daddy",
+    "role": "Member",
+    "photo": "friend.jpg",
+    "contacts": {
+      "whatsapp": "https://wa.me/91XXXXXXXXXX",
+      "insta": "https://instagram.com/handle",
+      "phone": "tel:+91XXXXXXXXXX"
+    }
+  },
+  {
+    "id": 2,
+    "name": "Daddy",
+    "role": "Member",
+    "photo": "friend.jpg",
+    "contacts": {
+      "whatsapp": "https://wa.me/91XXXXXXXXXX",
+      "insta": "https://instagram.com/handle",
+      "phone": "tel:+91XXXXXXXXXX"
+    }
+  },
+  {
+    "id": 2,
+    "name": "Daddy",
+    "role": "Member",
+    "photo": "friend.jpg",
+    "contacts": {
+      "whatsapp": "https://wa.me/91XXXXXXXXXX",
+      "insta": "https://instagram.com/handle",
+      "phone": "tel:+91XXXXXXXXXX"
+    }
+  },
+  {
+    "id": 2,
+    "name": "Daddy",
+    "role": "Member",
+    "photo": "friend.jpg",
+    "contacts": {
+      "whatsapp": "https://wa.me/91XXXXXXXXXX",
+      "insta": "https://instagram.com/handle",
+      "phone": "tel:+91XXXXXXXXXX"
+    }
+  },
+  {
+    "id": 2,
+    "name": "Daddy",
+    "role": "Member",
+    "photo": "friend.jpg",
+    "contacts": {
+      "whatsapp": "https://wa.me/91XXXXXXXXXX",
+      "insta": "https://instagram.com/handle",
+      "phone": "tel:+91XXXXXXXXXX"
+    }
+  },
+  {
+    "id": 2,
+    "name": "Daddy",
+    "role": "Member",
+    "photo": "friend.jpg",
+    "contacts": {
+      "whatsapp": "https://wa.me/91XXXXXXXXXX",
+      "insta": "https://instagram.com/handle",
+      "phone": "tel:+91XXXXXXXXXX"
+    }
+  },
+  {
+    "id": 2,
+    "name": "Daddy",
+    "role": "Member",
+    "photo": "friend.jpg",
+    "contacts": {
+      "whatsapp": "https://wa.me/91XXXXXXXXXX",
+      "insta": "https://instagram.com/handle",
+      "phone": "tel:+91XXXXXXXXXX"
+    }
+  },
+  {
+    "id": 2,
+    "name": "Daddy",
+    "role": "Member",
+    "photo": "friend.jpg",
+    "contacts": {
+      "whatsapp": "https://wa.me/91XXXXXXXXXX",
+      "insta": "https://instagram.com/handle",
+      "phone": "tel:+91XXXXXXXXXX"
+    }
+  },
+  {
+    "id": 2,
+    "name": "Daddy",
+    "role": "Member",
+    "photo": "friend.jpg",
+    "contacts": {
+      "whatsapp": "https://wa.me/91XXXXXXXXXX",
+      "insta": "https://instagram.com/handle",
+      "phone": "tel:+91XXXXXXXXXX"
+    }
+  },
+  {
+    "id": 2,
+    "name": "Daddy",
+    "role": "Member",
+    "photo": "friend.jpg",
+    "contacts": {
+      "whatsapp": "https://wa.me/91XXXXXXXXXX",
+      "insta": "https://instagram.com/handle",
+      "phone": "tel:+91XXXXXXXXXX"
+    }
+  },
+  {
+    "id": 2,
+    "name": "Daddy",
+    "role": "Member",
+    "photo": "friend.jpg",
+    "contacts": {
+      "whatsapp": "https://wa.me/91XXXXXXXXXX",
+      "insta": "https://instagram.com/handle",
+      "phone": "tel:+91XXXXXXXXXX"
+    }
+  }
+]
