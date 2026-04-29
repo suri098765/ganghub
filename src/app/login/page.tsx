@@ -14,24 +14,52 @@ export default function Login() {
     e.preventDefault();
     setLoading(true);
 
+    // 1. CHECK THE WHITELIST FIRST
+    const { data: allowedMember, error: dbError } = await supabase
+      .from('whitelist')
+      .select('name')
+      .eq('email', email)
+      .single();
+
+    if (dbError || !allowedMember) {
+      alert("⛔ Access Denied: Your email is not on the official Gang list.");
+      setLoading(false);
+      return;
+    }
+
     if (isSignUp) {
-      // SIGN UP LOGIC
+      // 2. ATTEMPT SIGNUP
       const { error } = await supabase.auth.signUp({
         email,
         password,
-        options: {
-          data: {
-            full_name: email.split('@')[0], // Automatically sets name from email
-          }
-        }
+        options: { data: { full_name: allowedMember.name } } 
       });
-      if (error) alert(error.message);
-      else alert("Check your email for the confirmation link!");
+
+      // 3. SMART FIX FOR RE-SIGNUP
+      if (error) {
+        // If they already exist but aren't confirmed, trigger an auto-resend
+        if (error.message.includes("already registered") || error.status === 422) {
+          const { error: resendError } = await supabase.auth.resend({
+            type: 'signup',
+            email: email,
+          });
+
+          if (resendError) {
+            alert(`Account exists: ${resendError.message}`);
+          } else {
+            alert("Account already exists! We've sent a fresh confirmation link to your email.");
+          }
+        } else {
+          alert(error.message);
+        }
+      } else {
+        alert("Success! Check your email to confirm your account.");
+      }
     } else {
-      // LOGIN LOGIC
+      // 4. LOGIN LOGIC (stays the same)
       const { error } = await supabase.auth.signInWithPassword({ email, password });
       if (error) alert(error.message);
-      else router.push('/'); 
+      else router.push('/');
     }
     setLoading(false);
   };
